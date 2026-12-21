@@ -1034,7 +1034,7 @@ function lockApp(){
 }
 
 /* ================= LIVE SYNC (Google Sheets API) ================= */
-const API_URL='https://script.google.com/macros/s/AKfycbyF8pbpLcrM7dqe6ZIadgxMujlgMCPSTE--URx2HqgwVJoblk3PH4x1CHyRnJ6skZhoDQ/exec';
+const API_URL='https://script.google.com/macros/s/AKfycbxdoLc1QMeb831I-UR9gyMT83zCdAnfvZ9BdXx_TZL0fv6XxcNJmekynvOtwS9vMdbP/exec';
 const apiOn=()=>API_URL.indexOf('https://script.google.com/')===0;
 let dirty=false, pushTimer=null;
 function setSync(msg){ const el=$('syncStatus'); if(el)el.textContent=msg||''; }
