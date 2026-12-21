@@ -270,7 +270,7 @@ hr{border:none;border-top:1px solid var(--line);margin:14px 0}
   <div class="card">
     <h3 data-i18n="history">محفوظ شدہ بل</h3>
     <div class="tbl-wrap"><table>
-      <thead><tr><th data-i18n="colBillNo">بل نمبر</th><th data-i18n="colDate">تاریخ</th><th data-i18n="colCustomer">گاہک</th><th data-i18n="colBillTotal">کل رقم</th><th data-i18n="colPayType">ادائیگی</th><th data-i18n="colBillProfit">منافع</th><th data-i18n="colDue">باقی ادھار</th><th data-i18n="colPrint">پرنٹ</th></tr></thead>
+      <thead><tr><th data-i18n="colBillNo">بل نمبر</th><th data-i18n="colDate">تاریخ</th><th data-i18n="colCustomer">گاہک</th><th data-i18n="colBillTotal">کل رقم</th><th data-i18n="colPayType">ادائیگی</th><th data-i18n="colBillProfit">منافع</th><th data-i18n="colDue">باقی ادھار</th><th data-i18n="colPrint">پرنٹ / ڈیٹا</th></tr></thead>
       <tbody id="billHistory"></tbody>
     </table></div>
     <p class="empty" id="histEmpty"></p>
@@ -283,7 +283,7 @@ hr{border:none;border-top:1px solid var(--line);margin:14px 0}
     <div class="card">
       <h3 data-i18n="creditList">ادھار لینے والے گاہک</h3>
       <div class="tbl-wrap"><table>
-        <thead><tr><th data-i18n="colCustomer">گاہک</th><th data-i18n="colPhone">فون</th><th data-i18n="colBalance">باقی ادھار</th><th data-i18n="colLastDate">آخری تاریخ</th><th data-i18n="colDueDate">متوقع تاریخ</th><th data-i18n="colStatus">حیثیت</th></tr></thead>
+        <thead><tr><th data-i18n="colCustomer">گاہک</th><th data-i18n="colPhone">فون</th><th data-i18n="colBalance">باقی ادھار</th><th data-i18n="colLastDate">آخری تاریخ</th><th data-i18n="colDueDate">متوقع تاریخ</th><th data-i18n="colStatus">حیثیت</th><th>⚙</th></tr></thead>
         <tbody id="crBody"></tbody>
       </table></div>
       <p class="empty" id="crEmpty"></p>
@@ -291,7 +291,7 @@ hr{border:none;border-top:1px solid var(--line);margin:14px 0}
     <div class="card">
       <h3 id="ledgerTitle" data-i18n="ledger">کھاتہ</h3>
       <div class="tbl-wrap" style="max-height:320px;overflow-y:auto"><table>
-        <thead><tr><th data-i18n="colDate">تاریخ</th><th data-i18n="colKind">قسم</th><th data-i18n="colAmount">رقم</th><th data-i18n="colRef">حوالہ</th><th data-i18n="colBalance">بیلنس</th></tr></thead>
+        <thead><tr><th data-i18n="colDate">تاریخ</th><th data-i18n="colKind">قسم</th><th data-i18n="colAmount">رقم</th><th data-i18n="colRef">حوالہ</th><th data-i18n="colBalance">بیلنس</th><th>⚙</th></tr></thead>
         <tbody id="ledgerBody"></tbody>
       </table></div>
       <p class="empty" id="ledgerEmpty"></p>
@@ -423,7 +423,7 @@ hr{border:none;border-top:1px solid var(--line);margin:14px 0}
     <div class="card">
       <h3 data-i18n="dangerTitle">خطرناک کارروائی</h3>
       <p class="note" data-i18n="clearNote">یہ تمام پروڈکٹس، بل، ادھار اور ادائیگیاں مٹا دے گا۔</p>
-      <button class="btn d" onclick="clearAll()" data-i18n="clearAll">ڈیٹا مکمل مٹائیں (بیک اپ کے ساتھ)</button>
+      <button class="btn d" onclick="clearAll()" data-i18n="clearAll">تمام ڈیٹا مٹائیں</button>
     </div>
   </div>
 </section>
@@ -458,7 +458,7 @@ ur:{
  admSettings:'سیٹنگز', admName:'فارمیسی کا نام', admWarn:'ایکسپائری الرٹ (کتنے دن پہلے)', admSave:'سیٹنگز محفوظ کریں', admSaved:'سیٹنگز محفوظ ہو گئیں',
  backupTitle:'بیک اپ', backupNote:'تمام ڈیٹا ایک فائل میں محفوظ کریں، یا پرانا بیک اپ واپس لائیں۔', backupBtn:'بیک اپ ڈاؤن لوڈ کریں', restoreLabel:'بیک اپ فائل سے بحال کریں', restoreOk:'بیک اپ بحال ہو گیا', restoreFail:'یہ درست بیک اپ فائل نہیں',
  storageTitle:'ڈیٹا کہاں محفوظ ہے', storageNote:'ڈیٹا اسی براؤزر اور ڈیوائس میں محفوظ ہوتا ہے۔ براؤزر کی سائٹ ڈیٹا صاف کرنے سے یہ ختم ہو سکتا ہے، اس لیے ایکسل اور بیک اپ ہفتے میں ایک بار ضرور لیں۔',
- dangerTitle:'خطرناک کارروائی', clearNote:'یہ تمام پروڈکٹس، بل، ادھار اور ادائیگیاں مٹا دے گا۔', clearAll:'ڈیٹا مکمل مٹائیں (بیک اپ کے ساتھ)', clearC1:'کیا آپ واقعی تمام ڈیٹا مٹانا چاہتے ہیں؟', clearC2:'آخری تصدیق: یہ واپس نہیں آئے گا۔ جاری رکھیں؟', cleared:'تمام ڈیٹا مٹا دیا گیا',delStep1:'پہلے بیک اپ (JSON اور ایکسل) ڈاؤن لوڈ ہوں گے۔ ہر فائل کے لیے براؤزر اجازت مانگے تو Allow کریں۔ جاری رکھیں؟',delStep2:'ڈیٹا مٹانے کی تصدیق کے لیے بڑے حروف میں DELETE لکھیں:',delCancel:'منسوخ کر دیا گیا۔ کچھ نہیں مٹا۔',delStep3:'آخری تصدیق: گوگل شیٹ اور ایپ کا سارا ڈیٹا مٹ جائے گا۔ کیا آپ واقعی جاری رکھنا چاہتے ہیں؟',delFail:'ڈیٹا مکمل طور پر نہیں مٹ سکا۔ Apps Script کا تازہ ورژن چیک کریں',
+ dangerTitle:'خطرناک کارروائی', clearNote:'یہ تمام پروڈکٹس، بل، ادھار اور ادائیگیاں مٹا دے گا۔', clearAll:'تمام ڈیٹا مٹائیں', clearC1:'کیا آپ واقعی تمام ڈیٹا مٹانا چاہتے ہیں؟', clearC2:'آخری تصدیق: یہ واپس نہیں آئے گا۔ جاری رکھیں؟', cleared:'تمام ڈیٹا مٹا دیا گیا',
  ledgerOf:'کھاتہ: ', kindOf:'', flagNoSave:'محفوظ ہو گیا',dueDate:'متوقع ادائیگی کی تاریخ',colDueDate:'متوقع تاریخ',colStatus:'حیثیت',overdue:'مدت گزر گئی',onTime:'وقت پر',rptTitle:'منافع اور فروخت کی رپورٹ',rptDay:'روزانہ',rptMonth:'ماہانہ',rptYear:'سالانہ',rptPeriod:'مدت',rptBills:'بلوں کی تعداد',rptSales:'کل فروخت',rptCredit:'ادھار دیا گیا',rptProfit:'منافع',rptTop:'سب سے زیادہ منافع دینے والی پروڈکٹس',rptQtySold:'بکری (یونٹ)',findTitle:'پروڈکٹ تلاش کریں',findPh:'نام، بارکوڈ / QR، یا شیلف لکھیں',findHint:'نام لکھیں تاکہ پروڈکٹ، شیلف، قیمت اور ایکسپائری نظر آئیں',addToBill:'بل میں شامل',expired:'ایکسپائر ہو چکی',soonLabel:'ایکسپائری قریب',lowLabel:'کم اسٹاک',okLabel:'ٹھیک ہے',tabPrint:'پرنٹ',printTitle:'لیبل اور پرنٹ',pAll:'سب منتخب کریں',pNoneBtn:'ہٹائیں',printNote:'پرنٹر کمپیوٹر یا موبائل سے USB، Wi-Fi یا بلوٹوتھ سے جوڑیں۔ پرنٹ دبانے پر پرنٹر کی فہرست کھلے گی۔ PDF بھی بنا سکتے ہیں۔ رسید بل کی فہرست میں 🖨 سے نکلتی ہے۔',pLabels:'منتخب پروڈکٹس کے لیبل پرنٹ کریں',pNone:'کم از کم ایک پروڈکٹ منتخب کریں',currency:'روپے',colPrint:'پرنٹ',fImg:'پروڈکٹ کی تصویر (اختیاری)',rBill:'بل نمبر',rCust:'گاہک',rItem:'پروڈکٹ',rQty:'مقدار',rPrice:'قیمت',rTotal:'کل',rPaid:'ادا شدہ',rDue:'باقی ادھار',rThanks:'شکریہ، دوبارہ تشریف لائیں',camDefault:'کیمرہ',gateTitle:'سسٹم میں داخل ہوں',gatePh:'پاس ورڈ لکھیں',gateBtn:'کھولیں',wrongPass:'پاس ورڈ غلط ہے',noCrypto:'یہ براؤزر پاس ورڈ چیک نہیں کر سکتا۔ Chrome یا Edge استعمال کریں۔',lockBtn:'لاک کریں',synced:'ڈیٹا آن لائن محفوظ ہے',saving:'محفوظ ہو رہا ہے…',syncErr:'آن لائن رابطہ نہیں ہو سکا',loading:'ڈیٹا لوڈ ہو رہا ہے…'
 },
 en:{
@@ -481,7 +481,7 @@ en:{
  admSettings:'Settings', admName:'Pharmacy name', admWarn:'Expiry alert (days before)', admSave:'Save settings', admSaved:'Settings saved',
  backupTitle:'Backup', backupNote:'Save all data in one file, or restore an earlier backup.', backupBtn:'Download backup', restoreLabel:'Restore from backup file', restoreOk:'Backup restored', restoreFail:'This is not a valid backup file',
  storageTitle:'Where data is stored', storageNote:'Data is saved in this browser on this device. Clearing site data can remove it, so keep Excel and backups up to date.',
- dangerTitle:'Danger zone', clearNote:'This deletes all products, bills, credit and payments.', clearAll:'Delete all data (with backup)', clearC1:'Do you really want to delete all data?', clearC2:'Final confirmation: this cannot be undone. Continue?', cleared:'All data deleted',delStep1:'First, a full backup (JSON and Excel) will download. Allow the browser if it asks for multiple downloads. Continue?',delStep2:'To confirm, type DELETE in capital letters:',delCancel:'Cancelled. Nothing was deleted.',delStep3:'Final check: all data in the app and the Google Sheet will be deleted. Continue?',delFail:'Data could not be fully deleted. Check that the latest Apps Script version is deployed',
+ dangerTitle:'Danger zone', clearNote:'This deletes all products, bills, credit and payments.', clearAll:'Delete all data', clearC1:'Do you really want to delete all data?', clearC2:'Final confirmation: this cannot be undone. Continue?', cleared:'All data deleted',
  ledgerOf:'Ledger: ', kindOf:'', flagNoSave:'saved',dueDate:'Expected payment date',colDueDate:'Expected date',colStatus:'Status',overdue:'Overdue',onTime:'On time',rptTitle:'Sales & profit report',rptDay:'Daily',rptMonth:'Monthly',rptYear:'Yearly',rptPeriod:'Period',rptBills:'Bills',rptSales:'Total sales',rptCredit:'Credit given',rptProfit:'Profit',rptTop:'Top products by profit',rptQtySold:'Units sold',findTitle:'Find product',findPh:'Type name, barcode / QR, or shelf',findHint:'Type a name to see shelf, price and expiry',addToBill:'Add to bill',expired:'Expired',soonLabel:'Expiring soon',lowLabel:'Low stock',okLabel:'OK',tabPrint:'Print',printTitle:'Labels & Printing',pAll:'Select all',pNoneBtn:'Clear',printNote:'Connect your printer by USB, Wi-Fi or Bluetooth. Pressing Print opens the printer list. You can also save as PDF. Receipts are printed with the printer button in the Sales list.',pLabels:'Print labels for selected products',pNone:'Select at least one product',currency:'PKR',colPrint:'Print',fImg:'Product photo (optional)',rBill:'Bill no.',rCust:'Customer',rItem:'Product',rQty:'Qty',rPrice:'Price',rTotal:'Total',rPaid:'Paid',rDue:'Credit due',rThanks:'Thank you, please visit again',camDefault:'Camera',gateTitle:'Sign in to the system',gatePh:'Enter password',gateBtn:'Open',wrongPass:'Wrong password',noCrypto:'This browser cannot verify the password. Use Chrome or Edge.',lockBtn:'Lock',synced:'Data saved online',saving:'Saving…',syncErr:'Could not reach the online database',loading:'Loading data…'
 }};
 
@@ -666,7 +666,7 @@ function renderStock(){
     <td class="num">${f2(cost(it))}</td><td class="num">${f2(it.sellPrice)}</td><td class="num">${f2(profitPer(it))}</td>
     <td class="num">${it.qty<=it.minQty?`<b>${it.qty}</b>`:it.qty} ${esc(it.unit)}</td><td class="num">${it.minQty}</td>
     <td class="num">${esc(it.expiry)}</td><td><span class="tag ${it.inList==='نہیں'?'no':'ok'}">${it.inList==='نہیں'?t('no'):t('yes')}</span></td>
-    <td><div class="acts"><button class="btn s sm" onclick="editItem(${i})">${t('edit')}</button><button class="btn d sm" onclick="delItem(${i})">${t('delete')}</button></div></td></tr>`).join('');
+    <td><div class="acts"><button class="btn s sm" onclick="editItem(${i})">${t('edit')}</button><button class="btn d sm" onclick="delItem(${i})">🗑 ${t('delete')}</button></div></td></tr>`).join('');
   $('stockEmpty').textContent=rows.length?'':t('noItems');
 }
 
@@ -746,7 +746,7 @@ function saveBill(){
   alert(t('billSaved'));
 }
 function renderHistory(){
-  $('billHistory').innerHTML=bills.slice(0,200).map(b=>`<tr><td class="num">${b.no}</td><td>${esc(fmtDate(b.ts))}</td><td>${esc(b.customer||t('walkin'))}</td><td class="num">${f2(b.total)}</td><td>${esc(b.payType==='ادھار'?t('credit2'):t('cash'))}</td><td class="num">${f2(b.profit)}</td><td class="num">${f2(b.due||0)}</td><td><button class="btn pr" onclick="printReceipt(${b.no})">🖨</button></td></tr>`).join('');
+  $('billHistory').innerHTML=bills.slice(0,200).map(b=>`<tr><td class="num">${b.no}</td><td>${esc(fmtDate(b.ts))}</td><td>${esc(b.customer||t('walkin'))}</td><td class="num">${f2(b.total)}</td><td>${esc(b.payType==='ادھار'?t('credit2'):t('cash'))}</td><td class="num">${f2(b.profit)}</td><td class="num">${f2(b.due||0)}</td><td><div class="acts"><button class="btn pr" onclick="printReceipt(${b.no})">🖨</button><button class="btn s sm" onclick="downloadBill(${b.no})">⬇ ${bi('Download','ڈاؤن لوڈ')}</button><button class="btn d sm" onclick="deleteBill(${b.no})">🗑 ${t('delete')}</button></div></td></tr>`).join('');
   $('histEmpty').textContent=bills.length?'':t('histEmpty');
 }
 
@@ -825,7 +825,7 @@ function renderCredit(){
     const due=nextDue(x.c);
     const od=due&&new Date(due+'T00:00:00')<today;
     const st=!due?'':(od?`<span class="tag od">${t('overdue')}</span>`:`<span class="tag ok">${t('onTime')}</span>`);
-    return `<tr class="pick ${selCust===x.c?'sel':''}" data-c="${esc(x.c)}"><td>${esc(x.c)}</td><td class="num">${esc(ph)}</td><td class="num">${f2(x.bal)}</td><td>${lastOf(x.c)?esc(fmtDate(lastOf(x.c))):''}</td><td class="num">${esc(due)||'—'}</td><td>${st}</td></tr>`;
+    return `<tr class="pick ${selCust===x.c?'sel':''}" data-c="${esc(x.c)}"><td>${esc(x.c)}</td><td class="num">${esc(ph)}</td><td class="num">${f2(x.bal)}</td><td>${lastOf(x.c)?esc(fmtDate(lastOf(x.c))):''}</td><td class="num">${esc(due)||'—'}</td><td>${st}</td><td><div class="acts"><button class="btn s sm" onclick="event.stopPropagation();downloadCustomer('${encodeURIComponent(x.c)}')">⬇ ${bi('Download','ڈاؤن لوڈ')}</button><button class="btn d sm" onclick="event.stopPropagation();deleteCustomer('${encodeURIComponent(x.c)}')">🗑 ${t('delete')}</button></div></td></tr>`;
   }).join('');
   $('crBody').onclick=e=>{const tr=e.target.closest('tr[data-c]');if(tr)pickCust(tr.dataset.c);};
   $('crEmpty').textContent=names.length?'':t('noCred');
@@ -841,10 +841,10 @@ function renderLedger(){
   if(!c){$('ledgerBody').innerHTML='';$('ledgerEmpty').textContent=t('pickCust');return;}
   const ev=[];
   bills.filter(b=>b.customer===c&&b.due>0).forEach(b=>ev.push({ts:b.ts,kind:t('kindBill'),amt:b.due,ref:'#'+b.no+(b.dueDate?' · '+b.dueDate:''),sign:1}));
-  payments.filter(p=>p.customer===c).forEach(p=>ev.push({ts:p.ts,kind:t('kindPay'),amt:p.amount,ref:p.note||'',sign:-1}));
+  payments.forEach((p,pi)=>{if(p.customer===c)ev.push({ts:p.ts,kind:t('kindPay'),amt:p.amount,ref:p.note||'',sign:-1,pi});});
   ev.sort((a,b)=>a.ts-b.ts);
   let run=0;
-  $('ledgerBody').innerHTML=ev.map(e=>{run+=e.sign*e.amt;return `<tr><td>${esc(fmtDate(e.ts))}</td><td>${esc(e.kind)}</td><td class="num">${f2(e.amt)}</td><td>${esc(e.ref)}</td><td class="num">${f2(run)}</td></tr>`;}).reverse().join('');
+  $('ledgerBody').innerHTML=ev.map(e=>{run+=e.sign*e.amt;return `<tr><td>${esc(fmtDate(e.ts))}</td><td>${esc(e.kind)}</td><td class="num">${f2(e.amt)}</td><td>${esc(e.ref)}</td><td class="num">${f2(run)}</td><td>${e.pi!==undefined?`<button class="btn d sm" onclick="deletePay(${e.pi})">🗑 ${t('delete')}</button>`:''}</td></tr>`;}).reverse().join('');
   $('ledgerEmpty').textContent=ev.length?'':t('ledgerEmpty');
   $('ledgerTitle').textContent=t('ledgerOf')+c;
 }
@@ -886,28 +886,14 @@ function restoreBackup(e){
   r.readAsText(f);e.target.value='';
 }
 async function clearAll(){
-  // Step 1: download a full backup (JSON + Excel) first
-  if(!confirm(t('delStep1')))return;
-  try{ downloadBackup(); }catch(e){}
-  try{ exportXlsx(); }catch(e){}
-  // Step 2: type DELETE to confirm
-  const typed=prompt(t('delStep2'));
-  if(typed===null||typed.trim()!=='DELETE'){ alert(t('delCancel')); return; }
-  // Step 3: final confirmation
-  if(!confirm(t('delStep3')))return;
-  // Step 4: clear the online sheet and verify it is empty
+  if(!confirm(t('clearC1')))return;
+  if(!confirm(t('clearC2')))return;
   if(apiOn()){
-    setSync(t('saving'));
-    try{
-      const r=await api('reset');
-      if(!r||!r.ok){ alert(t('delFail')+' ('+((r&&r.error)||'')+')'); setSync(t('syncErr')); return; }
-      const c=await api('load');
-      const left=(c.stock||[]).length+(c.sales||[]).length+(c.credit||[]).length;
-      if(!c||!c.ok||left>0){ alert(t('delFail')+' ('+left+')'); setSync(t('syncErr')); return; }
-    }catch(e){ alert(t('delFail')); setSync(t('syncErr')); return; }
+    try{ const r=await api('reset'); if(!r||!r.ok){alert(t('syncErr'));return;} }
+    catch(e){ alert(t('syncErr')); return; }
   }
-  // Step 5: clear this device
   items=[];bills=[];payments=[];billLines=[];dirty=false;
+  try{['nph_items','nph_bills','nph_pay'].forEach(k=>localStorage.setItem(k,'[]'));}catch(e){}
   cacheLocal();renderAll();setSync(apiOn()?t('synced'):'');alert(t('cleared'));
 }
 
@@ -1007,15 +993,15 @@ async function sha256Hex(str){
 async function tryLogin(){
   const v=$('gPass').value;
   if(apiOn()){
-    sessionStorage.setItem('nph_pass',v);
+    SESSION_PASS=v;
     try{
       const r=await api('login');
       if(r&&r.ok){
         sessionStorage.setItem('nph_ok','1');
         $('gate').style.display='none';$('gPass').value='';$('gErr').textContent='';
         await loadRemote();
-      }else{ sessionStorage.removeItem('nph_pass'); $('gErr').textContent=t('wrongPass'); }
-    }catch(e){ sessionStorage.removeItem('nph_pass'); $('gErr').textContent=t('syncErr'); }
+      }else{ SESSION_PASS=''; $('gErr').textContent=t('wrongPass'); }
+    }catch(e){ SESSION_PASS=''; $('gErr').textContent=t('syncErr'); }
     return;
   }
   try{
@@ -1028,7 +1014,7 @@ async function tryLogin(){
   }catch(e){ $('gErr').textContent=t('noCrypto'); }
 }
 function lockApp(){
-  sessionStorage.removeItem('nph_ok');
+  sessionStorage.removeItem('nph_ok'); SESSION_PASS='';
   $('gate').style.display='flex';
   $('gPass').focus();
 }
@@ -1036,10 +1022,11 @@ function lockApp(){
 /* ================= LIVE SYNC (Google Sheets API) ================= */
 const API_URL='https://script.google.com/macros/s/AKfycbxdoLc1QMeb831I-UR9gyMT83zCdAnfvZ9BdXx_TZL0fv6XxcNJmekynvOtwS9vMdbP/exec';
 const apiOn=()=>API_URL.indexOf('https://script.google.com/')===0;
+let SESSION_PASS='';
 let dirty=false, pushTimer=null;
 function setSync(msg){ const el=$('syncStatus'); if(el)el.textContent=msg||''; }
 async function api(action,data){
-  const body=Object.assign({action,pass:sessionStorage.getItem('nph_pass')||''},data||{});
+  const body=Object.assign({action,pass:SESSION_PASS||''},data||{});
   const r=await fetch(API_URL,{method:'POST',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify(body)});
   return r.json();
 }
@@ -1176,9 +1163,77 @@ $('b_paid').addEventListener('input',renderBill);
 clearForm();
 loadSettingsForm();
 applyLang();
-$('gate').style.display=sessionStorage.getItem('nph_ok')?'none':'flex';
+sessionStorage.removeItem('nph_ok');
+$('gate').style.display='flex';
 if(apiOn()&&sessionStorage.getItem('nph_ok')){ loadRemote(); }
 setInterval(()=>{ if(apiOn()&&sessionStorage.getItem('nph_ok')) loadRemote(true); },20000);
+
+/* ================= DELETE + DOWNLOAD HELPERS ================= */
+function bi(en,ur){ return lang==='ur'?ur:en; }
+function csvDownload(rows,name){
+  const csv='\uFEFF'+rows.map(r=>r.map(c=>{c=String(c??'');return /[",\n]/.test(c)?'"'+c.replace(/"/g,'""')+'"':c;}).join(',')).join('\r\n');
+  const a=document.createElement('a');
+  a.href=URL.createObjectURL(new Blob([csv],{type:'text/csv;charset=utf-8'}));
+  a.download=name; a.click();
+  setTimeout(()=>URL.revokeObjectURL(a.href),1000);
+}
+function restoreStock(b){
+  (b.lines||[]).forEach(l=>{
+    const it=items.find(x=>x.name===l.name&&(x.type||'')===(l.type||''))||items.find(x=>x.name===l.name);
+    if(it) it.qty=(+it.qty||0)+(+l.qty||0);
+  });
+}
+function billRows(list){
+  const rows=[[bi('Bill no','بل نمبر'),bi('Date','تاریخ'),bi('Customer','گاہک'),bi('Phone','فون'),bi('Product','پروڈکٹ'),bi('Qty','مقدار'),bi('Price','قیمت'),bi('Total','کل'),bi('Payment','ادائیگی'),bi('Due','باقی ادھار')]];
+  list.forEach(b=>b.lines.forEach((l,idx)=>rows.push([b.no,fmtDate(b.ts),b.customer||'',b.phone||'',l.name,l.qty,l.price,(l.qty*l.price).toFixed(2),b.payType,idx===0?(b.due||0):''])));
+  return rows;
+}
+function downloadBill(no){
+  const b=bills.find(x=>x.no===no); if(!b)return;
+  csvDownload(billRows([b]),'bill_'+no+'.csv');
+}
+function deleteBill(no){
+  if(!confirm(bi('Delete this bill? Its stock will be returned and its credit removed.','یہ بل حذف کریں؟ اس کا اسٹاک واپس ہوگا اور ادھار ختم ہوگا۔')))return;
+  if(!confirm(bi('Are you really sure? This cannot be undone.','کیا واقعی حذف کرنا ہے؟ یہ واپس نہیں ہو سکتا۔')))return;
+  const b=bills.find(x=>x.no===no); if(!b)return;
+  restoreStock(b);
+  bills=bills.filter(x=>x.no!==no);
+  billLines=[];
+  persist(); renderAll();
+}
+function customerOf(enc){ return decodeURIComponent(enc); }
+function downloadCustomer(enc){
+  const c=customerOf(enc);
+  const ev=[];
+  bills.filter(b=>b.customer===c).forEach(b=>{ if(b.due>0) ev.push({ts:b.ts,kind:t('kindBill'),amt:b.due,ref:'#'+b.no,sign:1}); });
+  payments.forEach(p=>{ if(p.customer===c) ev.push({ts:p.ts,kind:t('kindPay'),amt:p.amount,ref:p.note||'',sign:-1}); });
+  ev.sort((a,b)=>a.ts-b.ts);
+  let run=0;
+  const rows=[[bi('Date','تاریخ'),bi('Type','قسم'),bi('Amount','رقم'),bi('Reference','حوالہ'),bi('Balance','بیلنس')]];
+  ev.forEach(e=>{ run+=e.sign*e.amt; rows.push([fmtDate(e.ts),e.kind,e.amt,e.ref,run.toFixed(2)]); });
+  rows.push([]);
+  rows.push([bi('Bills of this customer','اس گاہک کے بل')]);
+  rows.push(...billRows(bills.filter(b=>b.customer===c)).slice(1));
+  csvDownload(rows,'customer_'+c.replace(/[^\w\u0600-\u06FF]+/g,'_')+'.csv');
+}
+function deleteCustomer(enc){
+  const c=customerOf(enc);
+  if(!confirm(bi('Delete this customer and ALL their bills and payments?','اس گاہک کا پورا ریکارڈ (بل اور ادائیگیاں) حذف کریں؟')))return;
+  if(confirm(bi('Download this customer record (CSV) before deleting?','حذف کرنے سے پہلے اس گاہک کا ریکارڈ ڈاؤن لوڈ کریں؟'))) downloadCustomer(enc);
+  if(!confirm(bi('Are you really sure? This cannot be undone.','کیا واقعی حذف کرنا ہے؟ یہ واپس نہیں ہو سکتا۔')))return;
+  bills.filter(b=>b.customer===c).forEach(restoreStock);
+  bills=bills.filter(b=>b.customer!==c);
+  payments=payments.filter(p=>p.customer!==c);
+  if(selCust===c) selCust='';
+  billLines=[];
+  persist(); renderAll();
+}
+function deletePay(idx){
+  if(!confirm(bi('Delete this payment?','یہ ادائیگی حذف کریں؟')))return;
+  if(!confirm(bi('Are you really sure?','کیا واقعی حذف کرنا ہے؟')))return;
+  payments.splice(idx,1);
+  persist(); renderAll();
+}
 </script>
 </body>
 </html>
