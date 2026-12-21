@@ -525,8 +525,10 @@ function cacheLocal(){
     localStorage.setItem('nph_settings',JSON.stringify(settings));
   }catch(e){}
 }
+let localVer=0;
 function persist(){
   cacheLocal();
+  localVer++;
   if(apiOn()){ dirty=true; scheduleRemoteSave(); }
   scheduleSync();
 }
@@ -1078,8 +1080,9 @@ async function pushRemote(){
   if(!apiOn())return;
   setSync(t('saving'));
   try{
+    const v0=localVer;
     const r=await api('save',buildRows());
-    if(r&&r.ok){dirty=false;setSync(t('synced'));}
+    if(r&&r.ok){ if(localVer===v0) dirty=false; setSync(t('synced')); }
     else{setSync(t('syncErr'));}
   }catch(e){ setSync(t('syncErr')); }
 }
@@ -1088,8 +1091,10 @@ async function loadRemote(silent){
   if(!apiOn()||dirty)return;
   if(!silent)setSync(t('loading'));
   try{
+    const v0=localVer;
     const r=await api('load');
     if(!r||!r.ok)throw new Error();
+    if(dirty||localVer!==v0) return;   // local change happened during the request: keep local, do not overwrite
     const st=rowsToState(r.stock,r.sales,r.credit);
     items=st.items; bills=st.bills; payments=st.payments;
     cacheLocal(); renderAll(); setSync(t('synced'));
