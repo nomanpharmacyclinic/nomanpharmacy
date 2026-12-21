@@ -1019,7 +1019,7 @@ function lockApp(){
 }
 
 /* ================= LIVE SYNC (Google Sheets API) ================= */
-const API_URL='https://script.google.com/macros/s/AKfycbxdoLc1QMeb831I-UR9gyMT83zCdAnfvZ9BdXx_TZL0fv6XxcNJmekynvOtwS9vMdbP/exec';
+const API_URL='https://script.google.com/macros/s/AKfycbyF8pbpLcrM7dqe6ZIadgxMujlgMCPSTE--URx2HqgwVJoblk3PH4x1CHyRnJ6skZhoDQ/exec';
 const apiOn=()=>API_URL.indexOf('https://script.google.com/')===0;
 let dirty=false, pushTimer=null;
 function setSync(msg){ const el=$('syncStatus'); if(el)el.textContent=msg||''; }
@@ -1089,10 +1089,6 @@ async function loadRemote(silent){
     const r=await api('load');
     if(!r||!r.ok)throw new Error();
     const st=rowsToState(r.stock,r.sales,r.credit);
-    if(!st.items.length&&!st.bills.length&&!st.payments.length&&items.length){
-      // First time online: upload the local data instead of wiping it
-      dirty=true; pushRemote(); return;
-    }
     items=st.items; bills=st.bills; payments=st.payments;
     cacheLocal(); renderAll(); setSync(t('synced'));
   }catch(e){ setSync(t('syncErr')); }
